@@ -1,0 +1,102 @@
+/* Main navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 60px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    position: fixed;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+/* Logo */
+.logo {
+    height: 50px;
+    width: 50px;
+}
+
+/* Navigation list */
+.list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffffff;
+    padding-right: 500px;
+}
+
+/* Navigation link */
+.list li {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* Dark background for navbar */
+.dark-nav {
+    background-color: #000;
+}
+
+/* Responsive Media Queries */
+
+/* Tablet and smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 10px;
+        height: 60px;
+    }
+
+    .logo {
+        height: 45px;
+        width: 45px;
+    }
+
+    /* Hide the navigation list and show the menu icon */
+    .list {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgba(48, 47, 47, 0.8);
+        border-radius: 5px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Show navigation list when menu is open */
+    .list.menu-open {
+        display: flex;
+    }
+
+    /* Adjust menu items for smaller screens */
+    .list li {
+        padding: 10px 0;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Remove the right padding for navigation list */
+    .list {
+        padding-right: 0;
+    }
+
+    /* Menu icon styles */
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        color: #ffffff;
+        position: absolute;
+            right: 20px;
+            /* Position it at the rightmost side */
+            top: 50%;
+            transform: translateY(-50%);
+    }
+}
